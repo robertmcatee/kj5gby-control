@@ -1,0 +1,35 @@
+{
+ "generated": "15:58:10 CST",
+ "generated_iso": "2026-12-16T15:58:10.361135-06:00",
+ "station": {
+  "call": "KJ5GBY",
+  "grid": "EL09sp",
+  "lat": 29.6585,
+  "lon": -98.471,
+  "place": "San Antonio, Texas",
+  "comment": "146.430 / robertmcatee.net - San Antonio, TX",
+  "rf": true,
+  "voice": true,
+  "voice_held_until": null
+ },
+ "status": "WEATHER SYSTEM IS DOWN",
+ "wx": {
+  "temperature_c": 18.8,
+  "temperature_f": 65.8,
+  "time": "2026-12-16 14:56:47",
+  "age_min": 61,
+  "battery_ok": true,
+  "sensor": "Acurite-606TX"
+ },
+ "telemetry": {
+  "seq": 170,
+  "cpu_temp_f": 104,
+  "load": 0.3,
+  "free_mem_pct": 77,
+  "disk_used_pct": 18,
+  "uptime_days": 43,
+  "web_up": true,
+  "last_beacon": "15:39 CST",
+  "last_beacon_iso": "2026-12-16T15:39:07-06:00"
+ }
+}
